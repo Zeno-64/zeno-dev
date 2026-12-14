@@ -16,7 +16,6 @@ const PAGINAS: Record<string, string> = {
   home: '/',
   projetos: '/projetos',
   servicos: '/servicos',
-  sobre: '/sobre',
   stack: '/stack',
   agora: '/agora',
   contato: '/contato',

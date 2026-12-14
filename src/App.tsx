@@ -17,7 +17,6 @@ const rotas = createBrowserRouter([
       { path: 'projetos', lazy: pagina(() => import('./pages/Projetos')) },
       { path: 'projetos/:slug', lazy: pagina(() => import('./pages/Projeto')) },
       { path: 'servicos', lazy: pagina(() => import('./pages/Servicos')) },
-      { path: 'sobre', lazy: pagina(() => import('./pages/Sobre')) },
       { path: 'stack', lazy: pagina(() => import('./pages/Stack')) },
       { path: 'agora', lazy: pagina(() => import('./pages/Agora')) },
       { path: 'contato', lazy: pagina(() => import('./pages/Contato')) },

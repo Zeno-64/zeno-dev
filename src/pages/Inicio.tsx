@@ -15,7 +15,6 @@ import Janela from '../components/ui/Janela'
 import { BLOG_URL } from '../data/blog'
 import { projetos } from '../data/projetos'
 import { metaPaginas, perfil } from '../data/site'
-import { certificacoes } from '../data/sobre'
 import { letreiro } from '../data/stack'
 import { usarMeta } from '../lib/meta'
 import { formatarData } from '../lib/movimento'
@@ -32,7 +31,6 @@ const numeros = [
   { valor: sitesEntregues, rotulo: 'sites entregues para negócios' },
   { valor: emProducao, rotulo: 'projetos no ar' },
   { valor: appsEmConstrucao, rotulo: 'apps em construção' },
-  { valor: certificacoes.length, rotulo: 'certificações AWS' },
 ]
 
 const frentes = [
@@ -45,8 +43,8 @@ const frentes = [
   {
     titulo: 'Backend que aguenta produção',
     prova: 'Java, Spring Boot e AWS no dia a dia da Hotmart, com duas certificações AWS no caminho.',
-    para: '/sobre',
-    rotulo: 'trajetória',
+    para: '/stack',
+    rotulo: 'ver a stack',
   },
   {
     titulo: 'Apps e ferramentas sob medida',
@@ -124,9 +122,9 @@ export default function Inicio() {
 
       {/* ---------- Números ---------- */}
       <section aria-label="Em números" className="border-y border-white/[0.06] py-10">
-        <dl className="grid grid-cols-2 gap-y-8 md:grid-cols-4">
+        <dl className="grid grid-cols-1 gap-y-8 sm:grid-cols-3">
           {numeros.map((n, i) => (
-            <Revelar key={n.rotulo} atraso={i * 0.08} className="px-2 md:border-l md:border-white/[0.06] md:px-6 md:first:border-l-0">
+            <Revelar key={n.rotulo} atraso={i * 0.08} className="px-2 sm:border-l sm:border-white/[0.06] sm:px-6 sm:first:border-l-0">
               <dt className="sr-only">{n.rotulo}</dt>
               <dd>
                 <Contador

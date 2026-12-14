@@ -81,7 +81,6 @@ const NOMES_PAGINA: Record<string, string> = {
   '/': 'Zeno',
   '/projetos': 'Projetos',
   '/servicos': 'Serviços',
-  '/sobre': 'Sobre',
   '/stack': 'Stack',
   '/agora': 'Agora',
   '/contato': 'Contato',

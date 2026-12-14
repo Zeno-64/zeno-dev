@@ -1,7 +1,7 @@
 # zeno.dev.br — portfólio
 
 Site de várias páginas do Zeno: projetos com contexto e decisões, serviços,
-sobre, stack, `/agora` e um contato que monta o briefing sozinho. Mesmo
+stack, `/agora` e um contato que monta o briefing sozinho. Mesmo
 estilo do `zeno.net.br` (fundo escuro, luz azul na borda, Chakra Petch em
 itálico), com mais espaço e mais movimento.
 
@@ -44,7 +44,6 @@ Tudo que é texto está em `src/data/` — não precisa abrir componente.
 | `site.ts`            | perfil, **contato**, domínios, menu e título/descrição de cada página |
 | `projetos.ts`        | os projetos (cards, filtros e a página de cada case)             |
 | `servicos.ts`        | ofertas, processo de trabalho e perguntas frequentes             |
-| `sobre.ts`           | bio, trajetória, certificações, princípios                       |
 | `stack.ts`           | ferramentas por grupo e o letreiro da home                       |
 | `agora.ts`           | a página `/agora` — mude `atualizadoEm` quando atualizar         |
 | `blog.ts`            | endereço do feed do blog e os posts de reserva                   |
@@ -55,8 +54,8 @@ Tudo que é texto está em `src/data/` — não precisa abrir componente.
   de propósito. Preenchidos, aparecem os botões "Enviar pelo WhatsApp" e
   "Enviar por e-mail" no `/contato` (o WhatsApp abre o app no celular e o
   WhatsApp Web no computador). WhatsApp no formato `5511999999999`.
-- **Nome:** `perfil.nome` aparece na página Sobre. Deixe `''` para assinar
-  só como Zeno.
+- **Página Sobre:** arquivada em `arquivo/sobre/` (fora do build); o `LEIAME.md`
+  de lá diz como recolocar no ar. `perfil.nome` só era usado por ela.
 
 ### Projeto novo
 

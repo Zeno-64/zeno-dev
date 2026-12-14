@@ -6,7 +6,7 @@ export const SITE_URL = 'https://zeno.dev.br'
 
 export const perfil = {
   nick: 'Zeno',
-  /** Nome que aparece na página Sobre. Deixe '' para assinar só como Zeno. */
+  /** Nome completo. Hoje não aparece em nenhuma página (só na Sobre, que está arquivada). */
   nome: 'Kevin Baradelli',
   papel: 'Engenheiro de software',
   cidade: 'São Paulo, BR',
@@ -51,7 +51,6 @@ export const navegacao = [
   { rota: '/', rotulo: 'Início' },
   { rota: '/projetos', rotulo: 'Projetos' },
   { rota: '/servicos', rotulo: 'Serviços' },
-  { rota: '/sobre', rotulo: 'Sobre' },
   { rota: '/stack', rotulo: 'Stack' },
   { rota: '/agora', rotulo: 'Agora' },
   { rota: '/contato', rotulo: 'Contato' },
@@ -74,10 +73,6 @@ export const metaPaginas: Record<string, { titulo: string; descricao: string }> 
     titulo: 'Serviços · Zeno',
     descricao:
       'Sites de uma página, catálogos, landing pages, apps e automações para negócios pequenos. Hospedagem sem mensalidade.',
-  },
-  '/sobre': {
-    titulo: 'Sobre · Zeno',
-    descricao: 'Quem está por trás do Zeno: trajetória, certificações e o que move os projetos.',
   },
   '/stack': {
     titulo: 'Stack · Zeno',
