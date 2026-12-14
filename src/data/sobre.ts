@@ -21,7 +21,7 @@ export const trajetoria: Marco[] = [
     quando: '2026',
     titulo: 'Zeno: sites e apps sob medida',
     texto:
-      'Nove sites para negócios pequenos, dois apps em desenvolvimento e uma extensão do Chrome em uso diário — todos no portfólio.',
+      'Nove sites para negócios pequenos, dois apps em desenvolvimento — todos no portfólio.',
     tipo: 'projeto',
   },
   {

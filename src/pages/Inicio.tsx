@@ -24,13 +24,13 @@ import { useUltimosPosts } from '../lib/useUltimosPosts'
 const sitesEntregues = projetos.filter(
   (p) => p.categoria === 'site' && p.slug !== 'zeno' && (p.status === 'no-ar' || p.status === 'entregue'),
 ).length
-const emProducao = projetos.filter((p) => p.status === 'no-ar' || p.status === 'em-uso').length
+const emProducao = projetos.filter((p) => p.status === 'no-ar').length
 const appsEmConstrucao = projetos.filter((p) => p.categoria === 'app' && p.status === 'em-andamento').length
 const noAr = projetos.filter((p) => p.status === 'no-ar' && p.slug !== 'zeno').length
 
 const numeros = [
   { valor: sitesEntregues, rotulo: 'sites entregues para negócios' },
-  { valor: emProducao, rotulo: 'projetos no ar ou em uso' },
+  { valor: emProducao, rotulo: 'projetos no ar' },
   { valor: appsEmConstrucao, rotulo: 'apps em construção' },
   { valor: certificacoes.length, rotulo: 'certificações AWS' },
 ]
@@ -50,7 +50,7 @@ const frentes = [
   },
   {
     titulo: 'Apps e ferramentas sob medida',
-    prova: 'Um app clínico multi-tenant, um app offline para a família e uma extensão do Chrome em uso diário.',
+    prova: 'Um app clínico multi-tenant e um app offline para a família, com automações sob medida quando o dia a dia pede.',
     para: '/projetos?tipo=app',
     rotulo: 'ver apps',
   },
@@ -117,7 +117,7 @@ export default function Inicio() {
           <TerminalInterativo />
           <p className="mt-3 text-center font-mono text-[0.68rem] text-suave">
             o terminal funciona: tente <span className="text-azul-claro">cd projetos</span> ou{' '}
-            <span className="text-azul-claro">abrir zapflow</span>
+            <span className="text-azul-claro">abrir cleduart</span>
           </p>
         </Revelar>
       </section>
@@ -146,7 +146,7 @@ export default function Inicio() {
           <TituloSecao
             rotulo="// trabalho selecionado"
             titulo="O que já está rodando"
-            descricao="Sites no ar, app em construção e uma extensão que alguém usa todo dia. Cada um com o contexto e as decisões por trás."
+            descricao="Sites no ar e um app em construção. Cada um com o contexto e as decisões por trás."
           />
           <Link to="/projetos" className="group mb-10 font-mono text-sm text-azul-claro hover:text-ciano">
             todos os {projetos.length} projetos{' '}
@@ -157,15 +157,23 @@ export default function Inicio() {
         </div>
 
         <div className="grid gap-x-8 gap-y-16 md:grid-cols-12">
-          {destaques.map((p, i) => (
-            <Revelar
-              key={p.slug}
-              atraso={(i % 2) * 0.1}
-              className={i % 4 === 0 || i % 4 === 3 ? 'md:col-span-7' : 'md:col-span-5 md:pt-16'}
-            >
-              <CartaoProjeto projeto={p} grande={i % 4 === 0 || i % 4 === 3} />
-            </Revelar>
-          ))}
+          {destaques.map((p, i) => {
+            // Linhas alternam 7+5 e 5+7. Se sobrar um sozinho na última linha,
+            // ele centraliza em 7 colunas em vez de ficar torto num canto.
+            const sozinho = i === destaques.length - 1 && destaques.length % 2 === 1
+            const grande = sozinho || i % 4 === 0 || i % 4 === 3
+            return (
+              <Revelar
+                key={p.slug}
+                atraso={(i % 2) * 0.1}
+                className={
+                  sozinho ? 'md:col-span-7 md:col-start-3' : grande ? 'md:col-span-7' : 'md:col-span-5 md:pt-16'
+                }
+              >
+                <CartaoProjeto projeto={p} grande={grande} />
+              </Revelar>
+            )
+          })}
         </div>
       </section>
 

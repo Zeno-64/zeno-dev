@@ -14,7 +14,7 @@ import { usarMeta } from '../lib/meta'
 import { EASE_SUAVE } from '../lib/movimento'
 import NaoEncontrado from './NaoEncontrado'
 
-const ROTULO_CATEGORIA = { site: 'Site', app: 'App', ferramenta: 'Ferramenta', laboratorio: 'Laboratório' } as const
+const ROTULO_CATEGORIA = { site: 'Site', app: 'App', laboratorio: 'Laboratório' } as const
 
 export default function Projeto() {
   const { slug = '' } = useParams()

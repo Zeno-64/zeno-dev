@@ -50,7 +50,7 @@ export const servicos: Servico[] = [
     titulo: 'Ferramentas e automações',
     para: 'Quem repete a mesma tarefa todo dia no navegador.',
     inclui: ['Extensões do Chrome', 'Fluxos dentro do WhatsApp Web', 'Testes automatizados desde o começo'],
-    exemplos: ['zapflow'],
+    exemplos: [],
   },
   {
     id: 'apps',

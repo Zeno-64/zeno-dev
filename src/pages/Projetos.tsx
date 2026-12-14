@@ -11,7 +11,7 @@ import { EASE_SUAVE } from '../lib/movimento'
 
 type Filtro = Categoria | 'todos'
 
-const ORDEM_STATUS: Status[] = ['no-ar', 'em-uso', 'em-andamento', 'entregue', 'pesquisa']
+const ORDEM_STATUS: Status[] = ['no-ar', 'em-andamento', 'entregue', 'pesquisa']
 
 export default function Projetos() {
   const meta = metaPaginas['/projetos']
@@ -38,7 +38,7 @@ export default function Projetos() {
       <CabecalhoPagina
         comando="ls ~/projetos"
         titulo="Projetos"
-        descricao="Sites de clientes, apps em construção, uma extensão em uso diário e o que está no laboratório. Clique em qualquer um para ver o contexto e as decisões."
+        descricao="Sites de clientes, apps em construção e o que está no laboratório. Clique em qualquer um para ver o contexto e as decisões."
       />
 
       <div className="sticky top-16 z-30 -mx-4 flex flex-wrap items-center justify-between gap-4 bg-fundo/70 px-4 py-3 backdrop-blur-xl md:-mx-6 md:px-6">

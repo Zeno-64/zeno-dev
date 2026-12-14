@@ -2,7 +2,6 @@ import { rotuloStatus, type Status } from '../../data/projetos'
 
 const COR: Record<Status, string> = {
   'no-ar': 'border-verde/30 bg-verde/10 text-verde',
-  'em-uso': 'border-azul-claro/30 bg-azul/10 text-azul-claro',
   entregue: 'border-gelo/25 bg-gelo/[0.07] text-gelo',
   'em-andamento': 'border-ambar/30 bg-ambar/10 text-ambar',
   pesquisa: 'border-vermelho-claro/30 bg-vermelho/10 text-vermelho-claro',

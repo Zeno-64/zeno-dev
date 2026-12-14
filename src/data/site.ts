@@ -68,7 +68,7 @@ export const metaPaginas: Record<string, { titulo: string; descricao: string }> 
   '/projetos': {
     titulo: 'Projetos · Zeno',
     descricao:
-      'Sites no ar, apps em desenvolvimento, extensão do Chrome e experimentos — com o contexto e as decisões de cada um.',
+      'Sites no ar, apps em desenvolvimento e experimentos — com o contexto e as decisões de cada um.',
   },
   '/servicos': {
     titulo: 'Serviços · Zeno',

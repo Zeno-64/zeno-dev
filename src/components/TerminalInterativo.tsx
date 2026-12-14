@@ -28,7 +28,7 @@ const AJUDA: [string, string][] = [
   ['ls', 'páginas do site'],
   ['cd <página>', 'vai até a página (ex.: cd projetos)'],
   ['projetos', 'lista os projetos'],
-  ['abrir <projeto>', 'abre um projeto (ex.: abrir zapflow)'],
+  ['abrir <projeto>', 'abre um projeto (ex.: abrir cleduart)'],
   ['stack', 'o que eu uso'],
   ['agora', 'no que estou trabalhando'],
   ['blog', 'abre o zeno.blog.br'],

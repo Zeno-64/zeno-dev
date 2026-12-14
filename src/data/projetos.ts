@@ -5,9 +5,9 @@
  *  Regra da casa: só fato. Nada de número inventado, depoimento ou
  *  "resultado" que não dê para mostrar. */
 
-export type Categoria = 'site' | 'app' | 'ferramenta' | 'laboratorio'
+export type Categoria = 'site' | 'app' | 'laboratorio'
 
-export type Status = 'no-ar' | 'em-uso' | 'entregue' | 'em-andamento' | 'pesquisa'
+export type Status = 'no-ar' | 'entregue' | 'em-andamento' | 'pesquisa'
 
 export type Projeto = {
   slug: string
@@ -39,13 +39,11 @@ export const categorias: { id: Categoria | 'todos'; rotulo: string }[] = [
   { id: 'todos', rotulo: 'Todos' },
   { id: 'site', rotulo: 'Sites' },
   { id: 'app', rotulo: 'Apps' },
-  { id: 'ferramenta', rotulo: 'Ferramentas' },
   { id: 'laboratorio', rotulo: 'Laboratório' },
 ]
 
 export const rotuloStatus: Record<Status, string> = {
   'no-ar': 'no ar',
-  'em-uso': 'em uso',
   entregue: 'entregue',
   'em-andamento': 'em andamento',
   pesquisa: 'pesquisa',
@@ -138,47 +136,6 @@ export const projetos: Projeto[] = [
       titulo: 'Peça nova é um objeto no array',
       texto: 'Todo o acervo vive em src/data/acervo.ts, com fotos em WebP de 1080 px e miniatura.',
     },
-  },
-  {
-    slug: 'zapflow',
-    nome: 'ZapFlow',
-    categoria: 'ferramenta',
-    status: 'em-uso',
-    ano: 2026,
-    para: 'Atendimento comercial pelo WhatsApp Web',
-    resumo: 'Extensão do Chrome que transforma o WhatsApp Web num CRM: abas, quadro, respostas rápidas e agendamentos.',
-    stack: ['JavaScript', 'Chrome Extension (Manifest V3)', 'Node (testes)'],
-    destaque: true,
-    capa: {
-      arquivo: 'manifest.json',
-      linhas: [
-        '"manifest_version": 3',
-        'barra lateral   → CRM · respostas · agenda',
-        'abas no topo    → por etapa do funil',
-        'botão flutuante → notas · lembretes · ⚡',
-        'versão          → 1.9.x, em uso diário',
-      ],
-    },
-    contexto:
-      'Quem vende pelo WhatsApp perde conversa no meio da lista. A ideia foi levar o CRM para dentro do WhatsApp Web, em vez de abrir mais uma aba com outro sistema.',
-    feito: [
-      'Abas de CRM com contagem de conversas e um quadro Kanban para arrastar contatos entre etapas',
-      'Respostas rápidas com ações, scripts, notas e lembretes',
-      'Janela de mensagens agendadas com recorrência, pausa e envio imediato',
-      'Configurações para ligar e desligar cada recurso do menu',
-    ],
-    decisoes: [
-      {
-        titulo: 'Sem etapa de build',
-        texto:
-          'O Chrome carrega os arquivos de src/ como estão. Menos ferramenta entre a correção e o cliente usando.',
-      },
-      {
-        titulo: 'Testes sem framework',
-        texto:
-          'Os content scripts rodam num contexto isolado do Node (vm.createContext) durante os testes, e um "WhatsApp falso" local deixa testar a interface sem conta real.',
-      },
-    ],
   },
   {
     slug: 'app-nutricionista',

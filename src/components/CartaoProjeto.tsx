@@ -7,7 +7,6 @@ import { CapaTerminal, TelaNavegador } from './ui/Telas'
 const ROTULO_CATEGORIA = {
   site: 'site',
   app: 'app',
-  ferramenta: 'ferramenta',
   laboratorio: 'laboratório',
 } as const
 
